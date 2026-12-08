@@ -1,0 +1,702 @@
+
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SMART QAZAQSTAN — discover Kazakhstan with smart tourism technology.">
+  <title>SMART QAZAQSTAN | Discover Kazakhstan</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="#home" class="logo">SMART <span>QAZAQSTAN</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+
+    <nav class="nav" id="mainNav">
+      <a href="#home" data-i18n="navHome">Басты бет</a>
+      <a href="#explore" data-i18n="navExplore">Бағыттар</a>
+      <a href="#planner" data-i18n="navPlanner">Маршрут</a>
+      <a href="#map" data-i18n="navMap">Карта</a>
+      <a href="#services" data-i18n="navServices">Мүмкіндіктер</a>
+      <a href="#help" data-i18n="navHelp">Көмек</a>
+    </nav>
+
+    <select id="languageSelect" class="language-select" aria-label="Choose language">
+      <option value="kk">ҚАЗ</option>
+      <option value="ru">РУС</option>
+      <option value="en">ENG</option>
+    </select>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow" data-i18n="heroEyebrow">КАЗАХСТАН • ЖАҢА КӨЗҚАРАС</p>
+
+        <h1 data-i18n="heroTitle">
+          Қазақстанды<br>
+          <span>жаңа қырынан</span><br>
+          таныңыз
+        </h1>
+
+        <p class="hero-description" data-i18n="heroText">
+          Бір платформа. Шексіз бағыттар. Ақылды саяхат.
+        </p>
+
+        <a href="#explore" class="button button-gold" data-i18n="heroButton">
+          Саяхатты бастау
+        </a>
+      </div>
+
+      <div class="hero-bottom">
+        <span>DISCOVER.</span>
+        <span>EXPLORE.</span>
+        <span>EXPERIENCE.</span>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro section">
+      <div>
+        <p class="eyebrow" data-i18n="introEyebrow">БІЗДІҢ ЖОБА</p>
+        <h2 data-i18n="introTitle">Туризмнің <span>цифрлық болашағы</span></h2>
+      </div>
+
+      <p data-i18n="introText">
+        SMART QAZAQSTAN — Қазақстанның туристік әлеуетін заманауи цифрлық
+        технологиялар арқылы таныстыратын бірыңғай платформа. Мұнда саяхат
+        бағытын таңдауға, картадан орындарды табуға және сапарды жоспарлауға болады.
+      </p>
+    </section>
+
+    <!-- DESTINATIONS -->
+    <section class="section explore-section" id="explore">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" data-i18n="exploreEyebrow">БІР ЕЛ — КӨП МҮМКІНДІК</p>
+          <h2 data-i18n="exploreTitle">Қазақстанды <span>зерттеңіз</span></h2>
+        </div>
+
+        <p data-i18n="exploreText">Өзіңізге ұнайтын бағытты таңдаңыз.</p>
+      </div>
+
+      <div class="filter-row">
+        <button class="filter-button active" data-filter="all" data-i18n="filterAll">Барлығы</button>
+        <button class="filter-button" data-filter="city" data-i18n="filterCity">Қалалық</button>
+        <button class="filter-button" data-filter="nature" data-i18n="filterNature">Табиғи</button>
+        <button class="filter-button" data-filter="culture" data-i18n="filterCulture">Тарихи</button>
+      </div>
+
+      <div class="destination-grid">
+
+        <article class="destination-card" data-category="city nature">
+          <img src="images/almaty.jpeg" alt="Almaty">
+          <div class="destination-info">
+            <span class="card-number">01 / ALMATY</span>
+            <h3>Алматы</h3>
+            <p data-i18n="almatyText">Таулар, қала өмірі және ерекше табиғат.</p>
+            <button class="text-button" data-destination="almaty" data-i18n="discover">Толығырақ ↗</button>
+          </div>
+        </article>
+
+        <article class="destination-card" data-category="city culture">
+          <img src="images/astana.jpeg" alt="Astana">
+          <div class="destination-info">
+            <span class="card-number">02 / ASTANA</span>
+            <h3>Астана</h3>
+            <p data-i18n="astanaText">Заманауи сәулет пен мәдениет орталығы.</p>
+            <button class="text-button" data-destination="astana" data-i18n="discover">Толығырақ ↗</button>
+          </div>
+        </article>
+
+        <article class="destination-card" data-category="nature">
+          <img src="images/burabay11.jpeg" alt="Burabay">
+          <div class="destination-info">
+            <span class="card-number">03 / BURABAY</span>
+            <h3>Бурабай</h3>
+            <p data-i18n="burabayText">Көлдер, ормандар және таза ауа.</p>
+            <button class="text-button" data-destination="burabay" data-i18n="discover">Толығырақ ↗</button>
+          </div>
+        </article>
+
+        <article class="destination-card" data-category="culture">
+          <img src="images/turkestan.jpeg" alt="Turkistan">
+          <div class="destination-info">
+            <span class="card-number">04 / TURKISTAN</span>
+            <h3>Түркістан</h3>
+            <p data-i18n="turkistanText">Тарихи мұра мен рухани мәдениет.</p>
+            <button class="text-button" data-destination="turkistan" data-i18n="discover">Толығырақ ↗</button>
+          </div>
+        </article>
+
+        <article class="destination-card" data-category="nature culture">
+          <img src="images/mangystau.jpeg" alt="Mangystau">
+          <div class="destination-info">
+            <span class="card-number">05 / MANGYSTAU</span>
+            <h3>Маңғыстау</h3>
+            <p data-i18n="mangystauText">Ерекше ландшафттар мен кең дала.</p>
+            <button class="text-button" data-destination="mangystau" data-i18n="discover">Толығырақ ↗</button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="destination-detail" id="destinationDetail" hidden></div>
+    </section>
+
+    <!-- TRIP PLANNER -->
+    <section class="section dark-section" id="planner">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" data-i18n="plannerEyebrow">SMART PLANNING</p>
+          <h2 data-i18n="plannerTitle">Саяхатыңызды <span>жоспарлаңыз</span></h2>
+        </div>
+
+        <p data-i18n="plannerText">
+          Бірнеше параметрді таңдаңыз — платформа сізге саяхат жоспарын ұсынады.
+        </p>
+      </div>
+
+      <div class="planner-box">
+
+        <div class="form-grid">
+
+          <label>
+            <span data-i18n="choosePlace">Бағытты таңдаңыз</span>
+            <select id="planPlace">
+              <option value="almaty">Алматы</option>
+              <option value="astana">Астана</option>
+              <option value="burabay">Бурабай</option>
+              <option value="turkistan">Түркістан</option>
+              <option value="mangystau">Маңғыстау</option>
+            </select>
+          </label>
+
+          <label>
+            <span data-i18n="tripDays">Сапар ұзақтығы</span>
+            <select id="planDays">
+              <option value="1">1</option>
+              <option value="2" selected>2</option>
+              <option value="3">3</option>
+              <option value="5">5</option>
+            </select>
+          </label>
+
+          <label>
+            <span data-i18n="tripInterest">Саяхат түрі</span>
+            <select id="planInterest">
+              <option value="nature" data-i18n="interestNature">Табиғат</option>
+              <option value="culture" data-i18n="interestCulture">Мәдениет</option>
+              <option value="city" data-i18n="interestCity">Қала</option>
+            </select>
+          </label>
+
+        </div>
+
+        <button class="button button-gold" id="generatePlan" data-i18n="generatePlan">
+          Маршрут құру
+        </button>
+
+        <div class="result-box" id="planResult" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- SMART MAP -->
+    <section class="section" id="map">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SMART MAP</p>
+          <h2 data-i18n="mapTitle">Қазақстан <span>картасы</span></h2>
+        </div>
+
+        <p data-i18n="mapText">Бес туристік бағыттың орналасуын картадан қараңыз.</p>
+      </div>
+
+      <div class="map-frame">
+        <iframe
+          title="Map of Kazakhstan"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=46.0%2C40.0%2C87.5%2C55.5&layer=mapnik"
+          loading="lazy">
+        </iframe>
+      </div>
+
+      <div class="map-links">
+        <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/Almaty+Kazakhstan">Алматы ↗</a>
+        <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/Astana+Kazakhstan">Астана ↗</a>
+        <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/Burabay+Kazakhstan">Бурабай ↗</a>
+        <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/Turkistan+Kazakhstan">Түркістан ↗</a>
+        <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/Mangystau+Kazakhstan">Маңғыстау ↗</a>
+      </div>
+    </section>
+
+    <!-- 9 SERVICE CARDS -->
+    <section class="section services-section" id="services">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" data-i18n="servicesEyebrow">DIGITAL EXPERIENCE</p>
+          <h2 data-i18n="servicesTitle">Ақылды <span>мүмкіндіктер</span></h2>
+        </div>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- 1 QR GUIDE -->
+        <article class="service-card">
+          <span class="service-icon">⌖</span>
+          <h3>QR Smart Guide</h3>
+          <p data-i18n="guideText">Туристік орындар туралы ақпарат пен QR-код.</p>
+          <button class="text-button" data-open="guide" data-i18n="openService">Ашу ↗</button>
+        </article>
+
+        <!-- 2 DIGITAL PASSPORT -->
+        <article class="service-card">
+          <span class="service-icon">✧</span>
+          <h3>Digital Passport</h3>
+          <p data-i18n="passportText">Саяхаттарыңызға цифрлық белгілер жинаңыз.</p>
+          <button class="text-button" data-open="passport" data-i18n="openService">Ашу ↗</button>
+        </article>
+
+        <!-- 3 WORLD MONITORING -->
+        <article class="service-card">
+          <span class="service-icon">◫</span>
+          <h3>World Monitoring</h3>
+          <p data-i18n="monitoringText">Әлем елдеріндегі ақылды туризмді салыстыру.</p>
+          <button class="text-button" data-open="monitoring" data-i18n="openService">Ашу ↗</button>
+        </article>
+
+        <!-- 4 ECO TOURISM -->
+        <article class="service-card">
+          <span class="service-icon">♧</span>
+          <h3>Eco Tourism</h3>
+          <p data-i18n="ecoText">Табиғи бағыттар және жауапты саяхат.</p>
+          <button class="text-button" data-open="eco" data-i18n="openService">Ашу ↗</button>
+        </article>
+
+        <!-- 5 SMART WEATHER -->
+        <article class="service-card">
+          <span class="service-icon">☼</span>
+          <h3>Smart Weather</h3>
+          <p data-i18n="weatherText">Туристік қалалардағы ауа райын тексеру.</p>
+          <button class="text-button" data-open="weather" data-i18n="openService">Ашу ↗</button>
+        </article>
+
+        <!-- 6 TRAVEL BUDGET -->
+        <article class="service-card">
+          <span class="service-icon">₸</span>
+          <h3>Travel Budget</h3>
+          <p>Сапар шығындарын алдын ала есептеңіз.</p>
+          <button class="text-button" data-open="budget" data-i18n="openService">Ашу ↗</button>
+        </article>
+
+        <!-- 7 VIRTUAL KAZAKHSTAN -->
+        <article class="service-card">
+          <span class="service-icon">◎</span>
+          <h3>Virtual Kazakhstan</h3>
+          <p data-i18n="virtualText">Қазақстанның көрікті жерлерін 360° форматында тамашалаңыз.</p>
+          <button class="text-button" data-open="virtual" data-i18n="openService">Ашу ↗</button>
+        </article>
+
+        <!-- 8 TRAVEL COMMUNITY -->
+        <article class="service-card">
+          <span class="service-icon">♡</span>
+          <h3>Travel Community</h3>
+          <p data-i18n="communityText">Саяхатшылардың пікірлері мен ұсыныстары.</p>
+          <button class="text-button" data-open="community" data-i18n="openService">Ашу ↗</button>
+        </article>
+
+        <!-- 9 TOURIST HELP -->
+        <article class="service-card">
+          <span class="service-icon">＋</span>
+          <h3>Tourist Help</h3>
+          <p data-i18n="helpText">Туристерге арналған пайдалы ақпарат.</p>
+          <button class="text-button" data-open="help" data-i18n="openService">Ашу ↗</button>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- QR SMART GUIDE -->
+    <section class="section dark-section tool-section" id="guide">
+      <p class="eyebrow">QR SMART GUIDE</p>
+      <h2 data-i18n="guideTitle">Цифрлық <span>гид</span></h2>
+
+      <div class="tool-box">
+        <label for="guidePlace" data-i18n="guideChoose">Дестинацияны таңдаңыз</label>
+
+        <select id="guidePlace">
+          <option value="almaty">Алматы</option>
+          <option value="astana">Астана</option>
+          <option value="burabay">Бурабай</option>
+          <option value="turkistan">Түркістан</option>
+          <option value="mangystau">Маңғыстау</option>
+        </select>
+
+        <div class="guide-description" id="guideDescription"></div>
+        <div class="qr-wrap"><div id="qrcode"></div></div>
+
+        <button class="button button-outline" id="speakGuide" data-i18n="listenGuide">
+          Аудиогидті тыңдау
+        </button>
+      </div>
+    </section>
+
+    <!-- DIGITAL PASSPORT -->
+    <section class="section" id="passport">
+      <p class="eyebrow">DIGITAL PASSPORT</p>
+      <h2 data-i18n="passportTitle">Сіздің саяхат <span>паспортыңыз</span></h2>
+
+      <p class="section-lead" data-i18n="passportLead">
+        Барған бағыттарыңызды белгілеп, жеке коллекцияңызды жинаңыз.
+      </p>
+
+      <div class="passport-grid" id="passportGrid"></div>
+      <p class="passport-progress" id="passportProgress"></p>
+
+      <button class="button button-outline" id="resetPassport" data-i18n="resetPassport">
+        Паспортты тазалау
+      </button>
+    </section>
+
+    <!-- WORLD MONITORING -->
+    <section class="section dark-section" id="monitoring">
+      <p class="eyebrow">WORLD MONITORING</p>
+      <h2 data-i18n="monitoringTitle">Әлемдік <span>тәжірибе</span></h2>
+
+      <p class="section-lead" data-i18n="monitoringLead">
+        Ақылды туризм бағытындағы бес елдің технологиялық мысалдары.
+      </p>
+
+      <div class="monitoring-table">
+
+        <div class="monitoring-row monitoring-head">
+          <span data-i18n="countryLabel">Ел</span>
+          <span data-i18n="exampleLabel">Мысал</span>
+        </div>
+
+        <div class="monitoring-row">
+          <strong>Қазақстан</strong>
+          <span data-i18n="kazExample">Цифрлық туристік сервистер</span>
+        </div>
+
+        <div class="monitoring-row">
+          <strong>Қытай</strong>
+          <span data-i18n="chinaExample">Мобильді төлемдер және цифрлық платформалар</span>
+        </div>
+
+        <div class="monitoring-row">
+          <strong>Испания</strong>
+          <span data-i18n="spainExample">Ақылды туристік бағыттар</span>
+        </div>
+
+        <div class="monitoring-row">
+          <strong>Оңтүстік Корея</strong>
+          <span data-i18n="koreaExample">Цифрлық қалалық сервистер</span>
+        </div>
+
+        <div class="monitoring-row">
+          <strong>Сингапур</strong>
+          <span data-i18n="singaporeExample">Smart Nation технологиялары</span>
+        </div>
+
+      </div>
+
+      <p class="small-note" data-i18n="monitoringNote">
+        Бұл — технологиялық мысалдар кестесі, ресми рейтинг немесе сандық көрсеткіштер емес.
+      </p>
+    </section>
+
+    <!-- ECO TOURISM -->
+    <section class="section" id="eco">
+      <p class="eyebrow">ECO TOURISM</p>
+      <h2 data-i18n="ecoTitle">Табиғатты <span>аялайық</span></h2>
+
+      <div class="eco-content">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85" alt="Beautiful nature">
+
+        <div>
+          <h3 data-i18n="ecoSubtitle">Жауапты саяхат — ортақ міндет</h3>
+
+          <p data-i18n="ecoDescription">
+            Табиғи аумақтарды таза сақтау, белгіленген маршруттармен жүру және
+            қоршаған ортаға зиян келтірмеу — экотуризмнің негізгі қағидалары.
+          </p>
+
+          <ul>
+            <li data-i18n="ecoTip1">Қоқысты табиғатта қалдырмаңыз.</li>
+            <li data-i18n="ecoTip2">Өсімдіктер мен жануарларға зиян келтірмеңіз.</li>
+            <li data-i18n="ecoTip3">Белгіленген туристік соқпақтарды пайдаланыңыз.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SMART WEATHER -->
+    <section class="section dark-section" id="weather">
+      <p class="eyebrow">SMART WEATHER</p>
+      <h2 data-i18n="weatherTitle">Саяхат алдындағы <span>ауа райы</span></h2>
+
+      <div class="tool-box">
+        <label for="weatherCity" data-i18n="weatherChoose">Қаланы таңдаңыз</label>
+
+        <select id="weatherCity">
+          <option value="almaty">Алматы</option>
+          <option value="astana">Астана</option>
+          <option value="burabay">Бурабай</option>
+          <option value="turkistan">Түркістан</option>
+          <option value="mangystau">Маңғыстау</option>
+        </select>
+
+        <button class="button button-gold" id="getWeather" data-i18n="checkWeather">
+          Ауа райын тексеру
+        </button>
+
+        <div class="result-box" id="weatherResult" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- TRAVEL BUDGET -->
+    <section class="section" id="budget">
+      <p class="eyebrow">TRAVEL BUDGET</p>
+      <h2 data-i18n="budgetTitle">Сапар <span>бюджеті</span></h2>
+
+      <div class="tool-box light-tool">
+
+        <div class="form-grid">
+
+          <label>
+            <span data-i18n="peopleCount">Адам саны</span>
+            <input type="number" id="peopleCount" min="1" value="1">
+          </label>
+
+          <label>
+            <span data-i18n="daysCount">Күн саны</span>
+            <input type="number" id="daysCount" min="1" value="2">
+          </label>
+
+          <label>
+            <span data-i18n="transportCost">Көлік шығыны (₸)</span>
+            <input type="number" id="transportCost" min="0" value="15000">
+          </label>
+
+          <label>
+            <span data-i18n="hotelCost">Тұру (₸ / адам / күн)</span>
+            <input type="number" id="hotelCost" min="0" value="12000">
+          </label>
+
+          <label>
+            <span data-i18n="foodCost">Тамақ (₸ / адам / күн)</span>
+            <input type="number" id="foodCost" min="0" value="8000">
+          </label>
+
+          <label>
+            <span data-i18n="activityCost">Экскурсия (₸ / адам)</span>
+            <input type="number" id="activityCost" min="0" value="10000">
+          </label>
+
+        </div>
+
+        <button class="button button-gold" id="calculateBudget" data-i18n="calculateBudget">
+          Есептеу
+        </button>
+
+        <div class="result-box" id="budgetResult" aria-live="polite"></div>
+      </div>
+    </section>
+
+    
+
+
+
+<!-- VIRTUAL KAZAKHSTAN -->
+<section class="section dark-section" id="virtual">
+
+  <p class="eyebrow">VIRTUAL KAZAKHSTAN</p>
+
+  <h2 data-i18n="virtualTitle">
+    Қазақстанға <span>виртуалды саяхат</span>
+  </h2>
+
+  <p class="section-lead" data-i18n="virtualLead">
+    Қазақстанның ерекше табиғи орындарын 360° форматында тамашалаңыз.
+  </p>
+
+  <div class="gallery-grid">
+
+    <!-- SHYMBULAK -->
+    <div class="virtual-card">
+
+      <img src="images/shymbulak.jpeg" alt="Шымбұлақ">
+
+      <h3>Шымбұлақ — Алматы</h3>
+
+      <p>
+        Іле Алатауының баурайындағы әйгілі тау курорты.
+        Биік таулар мен әсем табиғат көріністерін тамашалаңыз.
+      </p>
+
+      <a
+        class="text-button"
+        href="https://commons.wikimedia.org/wiki/Category:Shymbulak"
+        target="_blank"
+        rel="noopener noreferrer">
+        Панораманы көру ↗
+      </a>
+
+    </div>
+
+    <!-- BURABAY -->
+    <div class="virtual-card">
+
+      <img src="images/burabay11.jpeg" alt="Бурабай">
+
+      <h3>Бурабай</h3>
+
+      <p>
+        Көгілдір көлдер, қарағайлы ормандар мен
+        Жұмбақтас жартастарының ерекше әлемі.
+      </p>
+
+      <a
+        class="text-button"
+        href="https://www.360cities.net/image/burabay-view-from-the-rocks-bolektau"
+        target="_blank"
+        rel="noopener noreferrer">
+        360° виртуалды турды көру ↗
+      </a>
+
+    </div>
+
+    <!-- MANGYSTAU -->
+    <div class="virtual-card">
+
+      <img src="images/mangystau.jpeg" alt="Маңғыстау">
+
+      <h3>Маңғыстау — Бозжыра</h3>
+
+      <p>
+        Ақ жартастарымен және ерекше табиғи
+        ландшафтымен танымал Бозжыра шатқалы.
+      </p>
+
+      <a
+        class="text-button"
+        href="https://www.360cities.net/ru/image/mangystau-bozzhira-4-kazakhstan?pano_detail=true&portfolio_view=false"
+        target="_blank"
+        rel="noopener noreferrer">
+        360° виртуалды турды көру ↗
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+    <!-- TRAVEL COMMUNITY -->
+    <section class="section" id="community">
+      <p class="eyebrow">TRAVEL COMMUNITY</p>
+      <h2 data-i18n="communityTitle">Саяхатшылар <span>пікірі</span></h2>
+
+      <div class="tool-box light-tool">
+
+        <label>
+          <span data-i18n="yourName">Есіміңіз</span>
+          <input type="text" id="reviewName" maxlength="40" placeholder="Name">
+        </label>
+
+        <label>
+          <span data-i18n="yourReview">Пікіріңіз</span>
+          <textarea id="reviewText" rows="3" maxlength="400"></textarea>
+        </label>
+
+        <button class="button button-gold" id="addReview" data-i18n="addReview">
+          Пікір қалдыру
+        </button>
+
+        <div id="reviewsList" class="reviews-list"></div>
+
+        <p class="small-note" data-i18n="reviewNote">
+          Пікірлер осы браузерде ғана сақталады және жария түрде жіберілмейді.
+        </p>
+      </div>
+    </section>
+
+    <!-- TOURIST HELP -->
+    <section class="section dark-section" id="help">
+      <p class="eyebrow">TOURIST HELP</p>
+      <h2 data-i18n="helpTitle">Саяхатшыға <span>көмек</span></h2>
+
+      <div class="help-grid">
+
+        <article>
+          <h3 data-i18n="helpEmergency">Төтенше жағдай</h3>
+          <p><strong>112</strong> — бірыңғай шұғыл қызмет нөмірі</p>
+        </article>
+
+        <article>
+          <h3 data-i18n="helpDocuments">Құжаттар</h3>
+          <p data-i18n="helpDocumentsText">
+            Жеке құжаттарыңызды және қажет брондау мәліметтерін өзіңізбен бірге ұстаңыз.
+          </p>
+        </article>
+
+        <article>
+          <h3 data-i18n="helpSafety">Қауіпсіздік</h3>
+          <p data-i18n="helpSafetyText">
+            Сапар алдында ауа райын, маршрутты және жергілікті ережелерді тексеріңіз.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+      <p class="eyebrow">SMART QAZAQSTAN</p>
+      <h2 data-i18n="finalTitle">Қазақстанды бірге <span>ашайық</span></h2>
+
+      <a href="#explore" class="button button-gold" data-i18n="heroButton">
+        Саяхатты бастау
+      </a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="#home" class="logo">SMART <span>QAZAQSTAN</span></a>
+
+    <p data-i18n="footerText">
+      Қазақстанның цифрлық туристік платформасы.
+    </p>
+
+    <span>© 2026 SMART QAZAQSTAN</span>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
